@@ -1,2 +1,17 @@
 # Installation Guide
+This is a guide to installing the game engine, both as an application, as well as the dev environment.
 
+These guides assume you are using a Windows device.
+
+## Application
+This is how to download and install the Minty Engine for use as a game engine.
+
+WIP.
+
+## Source
+This is how to download the Minty Engine source code, and edit/run the source code that way.
+
+WIP.
+- fork/clone
+- add MINTY_PATH to PATH system/environment variable
+- done?
