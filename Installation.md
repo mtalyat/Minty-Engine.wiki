@@ -16,4 +16,4 @@ WIP.
 - fork/clone
 - add path to the Minty-Engine directory to MINTY_PATH system/environment variable
 - build Runtime, Editor and Assembly
-- done?
+- RESTART DEVICE TO ENSURE CHANGES HAVE BEEN APPLIED
