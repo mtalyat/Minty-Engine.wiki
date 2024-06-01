@@ -14,4 +14,5 @@ This is how to download the Minty Engine source code, and edit/run the source co
 WIP.
 - fork/clone
 - add MINTY_PATH to PATH system/environment variable
+- build Runtime, Editor and Assembly
 - done?
