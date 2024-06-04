@@ -26,13 +26,13 @@ git clone https://github.com/mtalyat/Minty-Engine.git
 
 3. Add the path of the engine to the system/user environment variables.
 
-a. Search Windows for "environment variables".
-b. Click "Edit the system environment variables".
-c. Click "Environment Variables...".
-d. Click "New..." for either User variables or System variables. If you are unsure, do a user variable (top section).
-e. Enter "MINTY_PATH" for the "Variable name".
-f. Enter the path to the Minty-Engine repository directory for the "Variable value".
-g. Click "OK" x3.
+    1. Search Windows for "environment variables".
+    2. Click "Edit the system environment variables".
+    3. Click "Environment Variables...".
+    4. Click "New..." for either User variables or System variables. If you are unsure, do a user variable (top section).
+    5. Enter "MINTY_PATH" for the "Variable name".
+    6. Enter the path to the Minty-Engine repository directory for the "Variable value".
+    7. Click "OK" x3.
 
 You must *restart your device* for the changes to take effect.
 
