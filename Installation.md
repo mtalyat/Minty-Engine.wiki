@@ -11,9 +11,34 @@ WIP.
 ## Source
 This is how to download the Minty Engine source code, and edit/run the source code that way.
 
-WIP.
-- install cmake [https://cmake.org/download/](https://cmake.org/download/)
-- fork/clone
-- add path to the Minty-Engine directory to MINTY_PATH system/environment variable
-- build Runtime, Editor and Assembly
-- RESTART DEVICE TO ENSURE CHANGES HAVE BEEN APPLIED
+1. Install CMake.
+
+[https://cmake.org/download/](https://cmake.org/download/)
+
+The most recent version should be fine. It is easiest to install the Windows x64 Installer (cmake-3.29.4-windows-x86_64.msi).
+
+2. Clone the repository.
+
+```
+cd C:/your/path/to/the/repository
+git clone https://github.com/mtalyat/Minty-Engine.git
+```
+
+3. Add the path of the engine to the system/user environment variables.
+
+a. Search Windows for "environment variables".
+b. Click "Edit the system environment variables".
+c. Click "Environment Variables...".
+d. Click "New..." for either User variables or System variables. If you are unsure, do a user variable (top section).
+e. Enter "MINTY_PATH" for the "Variable name".
+f. Enter the path to the Minty-Engine repository directory for the "Variable value".
+g. Click "OK" x3.
+
+You must *restart your device* for the changes to take effect.
+
+4. Build the Runtime, Assembly, and Editor.
+
+Open the following Visual Studio solutions (in Visual Studio) and build each of them for Debug x64, and Release x64.
+- Runtime/MintyRuntime.sln
+- Editor/MintyEditor.sln
+- Assembly/MintyEngine.sln
