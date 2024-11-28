@@ -11,7 +11,7 @@ There are some prerequisites to use the Minty Engine, whether you want to use on
 
 [Download here](https://www.lunarg.com/vulkan-sdk/)
 
-The most recent version is sufficient. This is needed to build shaders.
+The most recent version is sufficient. This is needed to build shaders, and run the graphical projects in debug mode (when building from source).
 
 _Restart your device following the installation of all prerequisites!_
 
