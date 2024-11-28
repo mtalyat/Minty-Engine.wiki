@@ -8,7 +8,9 @@ These guides assume you are using a 64-bit Windows 10/11 device, as those are th
 There are some prerequisites to use the Minty Engine, whether you want to use only the application, or build from source. Please download the following:
 
 **_Vulkan Software Development Kit_**
-[https://www.lunarg.com/vulkan-sdk/](Download here).
+
+[Download here](https://www.lunarg.com/vulkan-sdk/)
+
 The most recent version is sufficient. This is needed to build shaders.
 
 ## Application
