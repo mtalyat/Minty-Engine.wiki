@@ -13,6 +13,8 @@ There are some prerequisites to use the Minty Engine, whether you want to use on
 
 The most recent version is sufficient. This is needed to build shaders.
 
+_Restart your device following the installation of all prerequisites!_
+
 ## Application
 This is how to download and install the Minty Engine for use as a game engine.
 
