@@ -3,6 +3,14 @@ This is a guide to installing the game engine, both as an application, as well a
 
 These guides assume you are using a 64-bit Windows 10/11 device, as those are the only supported operating systems at the moment.
 
+## Prerequisites
+
+There are some prerequisites to use the Minty Engine, whether you want to use only the application, or build from source. Please download the following:
+
+**_Vulkan Software Development Kit_**
+[https://www.lunarg.com/vulkan-sdk/](Download here).
+The most recent version is sufficient. This is needed to build shaders.
+
 ## Application
 This is how to download and install the Minty Engine for use as a game engine.
 
@@ -11,34 +19,16 @@ WIP.
 ## Source
 This is how to download the Minty Engine source code, and edit/run the source code that way.
 
-1. Install CMake.
-
-[https://cmake.org/download/](https://cmake.org/download/)
-
-The most recent version should be fine. It is easiest to install the Windows x64 Installer (cmake-3.29.4-windows-x86_64.msi).
-
-2. Clone the repository.
+1. Clone the repository.
 
 ```
 cd C:/your/path/to/the/repository
 git clone https://github.com/mtalyat/Minty-Engine.git
 ```
 
-3. Add the path of the engine to the system/user environment variables.
+2. Run the setup script.
+This script will generate user-specific files and build each project in the correct order.
 
-    1. Search Windows for "environment variables".
-    2. Click "Edit the system environment variables".
-    3. Click "Environment Variables...".
-    4. Click "New..." for either User variables or System variables. If you are unsure, do a user variable (top section).
-    5. Enter "MINTY_PATH" for the "Variable name".
-    6. Enter the path to the Minty-Engine repository directory for the "Variable value".
-    7. Click "OK" x3.
-
-You must *restart your device* for the changes to take effect.
-
-4. Build the Runtime, Assembly, and Editor.
-
-Open the following Visual Studio solutions (in Visual Studio) and build each of them for Debug x64, and Release x64.
-- Runtime/MintyRuntime.sln
-- Editor/MintyEditor.sln
-- Assembly/MintyEngine.sln
+```
+your/path/to/Minty-Engine/Scripts/Setup/setup.bat
+```
