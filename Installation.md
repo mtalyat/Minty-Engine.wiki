@@ -7,11 +7,23 @@ These guides assume you are using a 64-bit Windows 10/11 device, as those are th
 
 There are some prerequisites to use the Minty Engine, whether you want to use only the application, or build from source. Please download the following:
 
+**_Visual Studio_**
+
+[Download here](https://visualstudio.microsoft.com/downloads/)
+
+Any up-to-date version is sufficient. This is needed to build the projects. One day these will all be moved to CMake, but for now, it is all Visual Studio.
+
 **_Vulkan Software Development Kit_**
 
 [Download here](https://www.lunarg.com/vulkan-sdk/)
 
 The most recent version is sufficient. This is needed to build shaders, and run the graphical projects in debug mode (when building from source).
+
+**_CMake_**
+
+[Download here](https://cmake.org/download/)
+
+The most recent version is sufficient. It is easiest to download and use the Windows x64 Installer (cmake-3.29.4-windows-x86_64.msi).
 
 _Restart your device following the installation of all prerequisites!_
 
