@@ -43,7 +43,7 @@ git clone https://github.com/mtalyat/Minty-Engine.git
 ```
 
 2. Run the setup script.
-This script will generate user-specific files and build each project in the correct order.
+This script will generate user-specific files and build each project in the correct order. Run it as administrator (this is so it can create the MINTY_PATH environment variable).
 
 ```
 your/path/to/Minty-Engine/Scripts/Setup/setup.bat
